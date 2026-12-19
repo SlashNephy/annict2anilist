@@ -6,7 +6,7 @@ require (
 	github.com/caarlos0/env/v11 v11.4.2
 	github.com/cockroachdb/errors v1.14.0
 	github.com/goccy/go-json v0.12.0
-	github.com/hasura/go-graphql-client v0.16.0
+	github.com/hasura/go-graphql-client v0.16.1
 	github.com/joho/godotenv v1.5.1
 	github.com/labstack/gommon v0.5.0
 	github.com/samber/lo v1.53.0
@@ -18,7 +18,7 @@ require (
 require (
 	github.com/cockroachdb/logtags v0.0.0-20241215232642-bb51bb14a506 // indirect
 	github.com/cockroachdb/redact v1.1.6 // indirect
-	github.com/coder/websocket v1.8.14 // indirect
+	github.com/coder/websocket v1.8.15 // indirect
 	github.com/getsentry/sentry-go v0.46.0 // indirect
 	github.com/gogo/protobuf v1.3.2 // indirect
 	github.com/google/uuid v1.6.0 // indirect
